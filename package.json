@@ -1,0 +1,20 @@
+{
+  "name": "@rsbuild-example/express",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "cross-env BUILD=true rsbuild build",
+    "dev": "rsbuild dev"
+  },
+  "dependencies": {
+    "express": "5.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "22.13.14",
+    "@rsbuild/core": "2.0.0",
+    "run-script-webpack-plugin": "0.2.3",
+    "webpack-node-externals": "^3.0.0",
+    "source-map-support": "^0.5.21"
+  }
+}
